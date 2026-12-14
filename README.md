@@ -38,3 +38,7 @@ python -m pip install -r requirements.txt
 ```
 
 Then open `Mini-rag system.ipynb` in Jupyter or Databricks and run the notebook cells. Provide any required API credentials through your environment or notebook secret manager; never commit them.
+
+## UI preview
+
+Install the requirements above and run `streamlit run app.py` to view the animated interface preview. The preview is front-end only; document indexing and answers are still run from the notebook.

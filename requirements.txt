@@ -1,5 +1,6 @@
 faiss-cpu
 sentence-transformers
 groq
+streamlit
 PyPDF2
 numpy
